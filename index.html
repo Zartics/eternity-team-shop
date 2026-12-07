@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Eternity Team</title>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<h1>
+					Вас вітає <span>Eternity Team.</span><br />
+					Ваш комп'ютер не зможете зламати <span>навіть Ви.</span>
+				</h1>
+				<p>Оберіть програмне забезпечення для захисту саме для Вас</p>
+			</div>
+		</header>
+
+		<main class="container">
+			<div class="shop">
+				<section class="products">
+					<div class="card" data-id="01">
+						<img class="card-img" src="img/sentinel.png" alt="SentinelCore" />
+						<div class="card-body">
+							<h3>SentinelCore</h3>
+							<p>
+								Антивірус і антишпигунське ПЗ з поведінковим аналізом для
+								виявлення нових загроз.
+							</p>
+							<small data-items-in-box>Ліцензія: 1 рік / 1 ПК</small>
+
+							<div class="details-wrapper">
+								<div class="items counter-wrapper">
+									<div class="items__control" data-action="minus">-</div>
+									<div class="items__current" data-counter>1</div>
+									<div class="items__control" data-action="plus">+</div>
+								</div>
+								<div class="price">15 000 ₴</div>
+							</div>
+
+							<button data-cart type="button" class="btn">+ у кошик</button>
+						</div>
+					</div>
+
+					<div class="card" data-id="02">
+						<img class="card-img" src="img/shadow.png" alt="ShadowTrace" />
+						<div class="card-body">
+							<h3>ShadowTrace</h3>
+							<p>
+								Система моніторингу мережевої активності для виявлення
+								підозрілих з'єднань та витоку даних.
+							</p>
+							<small data-items-in-box>Ліцензія: 1 рік / 1 ПК</small>
+
+							<div class="details-wrapper">
+								<div class="items counter-wrapper">
+									<div class="items__control" data-action="minus">-</div>
+									<div class="items__current" data-counter>1</div>
+									<div class="items__control" data-action="plus">+</div>
+								</div>
+								<div class="price">18 000 ₴</div>
+							</div>
+
+							<button data-cart type="button" class="btn">+ у кошик</button>
+						</div>
+					</div>
+
+					<div class="card" data-id="03">
+						<img class="card-img" src="img/phantom.png" alt="PhantomWall" />
+						<div class="card-body">
+							<h3>PhantomWall</h3>
+							<p>
+								Персональний файрвол, що блокує несанкціоновані підключення та
+								приховує пристрій у мережі.
+							</p>
+							<small data-items-in-box>Ліцензія: 1 рік / 1 ПК</small>
+
+							<div class="details-wrapper">
+								<div class="items counter-wrapper">
+									<div class="items__control" data-action="minus">-</div>
+									<div class="items__current" data-counter>1</div>
+									<div class="items__control" data-action="plus">+</div>
+								</div>
+								<div class="price">20 000 ₴</div>
+							</div>
+
+							<button data-cart type="button" class="btn">+ у кошик</button>
+						</div>
+					</div>
+
+					<div class="card" data-id="04">
+						<img class="card-img" src="img/cipher.png" alt="CipherVault" />
+						<div class="card-body">
+							<h3>CipherVault</h3>
+							<p>
+								Менеджер паролів із функцією шифрування даних та захищеного
+								зберігання ключів.
+							</p>
+							<small data-items-in-box>Ліцензія: 1 рік / 1 ПК</small>
+
+							<div class="details-wrapper">
+								<div class="items counter-wrapper">
+									<div class="items__control" data-action="minus">-</div>
+									<div class="items__current" data-counter>1</div>
+									<div class="items__control" data-action="plus">+</div>
+								</div>
+								<div class="price">30 000 ₴</div>
+							</div>
+
+							<button data-cart type="button" class="btn">+ у кошик</button>
+						</div>
+					</div>
+				</section>
+
+				<aside class="cart">
+					<h3>Ваше замовлення</h3>
+
+					<div data-cart-empty class="cart-empty">Кошик порожній</div>
+
+					<div class="cart-wrapper"></div>
+
+					<div class="cart-total">
+						<p><span>Активація ключа:</span> <span>миттєво</span></p>
+						<p class="total">
+							<span>До сплати:</span>
+							<span><span class="total-price">0</span> ₴</span>
+						</p>
+					</div>
+
+					<form id="order-form">
+						<h4>Оформити ліцензію</h4>
+						<input type="email" placeholder="Ваш E-mail для ключа" />
+						<button type="submit" class="btn">ЗАМОВИТИ</button>
+					</form>
+				</aside>
+			</div>
+		</main>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
