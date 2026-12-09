@@ -253,6 +253,10 @@ header p {
 	font-size: 14px;
 }
 
+.none {
+	display: none !important;
+}
+
 @media (max-width: 860px) {
 	.shop,
 	.products {
